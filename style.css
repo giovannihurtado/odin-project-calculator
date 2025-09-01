@@ -14,6 +14,7 @@
   margin: 0 auto 16px;
   padding: 20px;
   color: #fff;
+  background-color: #020035;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
   border-radius: 5px;
 }
@@ -22,6 +23,7 @@
   margin: 0 auto 16px;
   padding: 20px;
   height: 10vh;
+  background-color: #f4fafc;
   border: solid 1.3px #333;
   border-radius: 5px;
 }
@@ -56,6 +58,30 @@
   margin: 5px;
   height: 10vh;
   width: 100%;
+  font-size: 20px;
+  font-weight: 500;
+  color: #020035;
+  background-color: #fffdd0;
   border-radius: 5px;
   border: solid 0.8px #ccc;
+}
+
+.btn-operator {
+  background-color: #fef250;
+}
+
+.btn-decimal {
+  background-color: #738678;
+}
+
+.btn-equals {
+  background-color: #c9d6e8;
+}
+
+.btn-clear {
+  background-color: #cc1a17;
+}
+
+.btn-reset {
+  background-color: #339c5e;
 }
