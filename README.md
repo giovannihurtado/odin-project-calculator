@@ -6,7 +6,7 @@
 
 ## Screenshot
 
-![Odin Calculator Screenshot](./screenshots/calculator.png)
+![Odin Calculator Screenshot](./screenshots/calculator-project.png)
 _The calculator interface showing the clean, modern design with number pad and operation buttons_
 
 ## Overview
