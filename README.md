@@ -1,5 +1,14 @@
 # Odin Calculator - Documentation
 
+## Live Demo
+
+🚀 **[View Live Application](https://giovannihurtado.github.io/odin-project-calculator/)**
+
+## Screenshot
+
+![Odin Calculator Screenshot](./screenshots/calculator.png)
+_The calculator interface showing the clean, modern design with number pad and operation buttons_
+
 ## Overview
 
 The Odin Calculator is a web-based calculator application built with HTML, CSS, and JavaScript. It provides basic arithmetic operations with a clean, user-friendly interface.
